@@ -1,18 +1,18 @@
 {
-  "syncedAt": "2026-12-20T20:48:00Z",
-  "source": "manual PP push — founder KeyBank total $925 (Notion HQ blocked by free-block limit)",
+  "syncedAt": "2026-12-26T17:19:14Z",
+  "source": "Notion HQ + GitHub Issues (sync_ops_map.py)",
   "engine": {
     "netLiq": 245.32,
     "phase": 1,
     "ytd": "red",
-    "maxLossPct": 3,
+    "maxLossPct": 7,
     "optionsBuyingPower": 110.0,
     "rule": "Defined-risk options only",
-    "source": "last-live-snapshot"
+    "source": "notion-hq-parse"
   },
   "cash": {
     "chime": 10.0,
-    "keybank": 925.0,
+    "keybank": 700.0,
     "keybankFloor": {
       "min": 700,
       "target": 2000
@@ -20,8 +20,8 @@
     "fidelityGo": 80.0,
     "groundfloor": 30.11
   },
-  "trustNotarized": false,
-  "openIssueCount": 11,
+  "trustNotarized": true,
+  "openIssueCount": 8,
   "kpis": [
     {
       "label": "Engine Net Liq",
@@ -31,14 +31,14 @@
     },
     {
       "label": "KeyBank Build",
-      "value": "$925",
-      "change": "Min floor cleared · target $2k",
-      "tone": "positive"
+      "value": "$700",
+      "change": "Floor $700",
+      "tone": "neutral"
     },
     {
       "label": "Open Issues",
-      "value": "11",
-      "change": "3 high",
+      "value": "8",
+      "change": "2 high",
       "tone": "neutral"
     },
     {
@@ -50,13 +50,58 @@
   ],
   "tableRows": [
     {
-      "id": "i13",
-      "name": "[Exec] KeyBank build to $700 floor — CLEARED at $925",
+      "id": "i17",
+      "name": "[Life] Family care load + housing instability \u2014 multi-year context",
       "type": "Task",
-      "status": "Done",
-      "owner": "Javarous",
-      "updated": "2026-12-20",
-      "priority": "high"
+      "status": "Open",
+      "owner": "PP",
+      "updated": "2026-09-24",
+      "priority": "medium"
+    },
+    {
+      "id": "i15",
+      "name": "[Brand] Execute Instagram migration \u2192 @houseofhadesinc",
+      "type": "Task",
+      "status": "Open",
+      "owner": "PP",
+      "updated": "2026-09-24",
+      "priority": "medium"
+    },
+    {
+      "id": "i12",
+      "name": "[Content] Optional: true Notion GitHub Issues synced DB (separate from Signal Log)",
+      "type": "Signal",
+      "status": "Open",
+      "owner": "PP / Javarous",
+      "updated": "2026-09-05",
+      "priority": "low"
+    },
+    {
+      "id": "i11",
+      "name": "[Exec] Reconnect GitHub connector with Projects scope",
+      "type": "Task",
+      "status": "Open",
+      "owner": "PP",
+      "updated": "2026-09-24",
+      "priority": "low"
+    },
+    {
+      "id": "i10",
+      "name": "[Exec] Weekly watchlist net-change refresh (post Aug 3\u20137)",
+      "type": "Watchlist",
+      "status": "Open",
+      "owner": "PP",
+      "updated": "2026-09-05",
+      "priority": "medium"
+    },
+    {
+      "id": "i8",
+      "name": "Stage 1 content cadence \u2014 ship next posts",
+      "type": "Task",
+      "status": "Open",
+      "owner": "PP / Javarous",
+      "updated": "2026-09-04",
+      "priority": "medium"
     },
     {
       "id": "i5",
@@ -77,38 +122,45 @@
       "priority": "high"
     },
     {
-      "id": "i8",
-      "name": "Stage 1 content cadence — ship next posts",
-      "type": "Task",
-      "status": "Open",
-      "owner": "PP / Javarous",
-      "updated": "2026-09-04",
-      "priority": "medium"
-    },
-    {
-      "id": "i15",
-      "name": "[Brand] Execute Instagram migration → @houseofhadesinc",
-      "type": "Task",
-      "status": "Open",
-      "owner": "PP",
-      "updated": "2026-09-24",
-      "priority": "medium"
-    },
-    {
       "id": "eng",
       "name": "Engine Phase 1 risk discipline",
       "type": "Position",
       "status": "Active",
       "owner": "PP",
-      "updated": "Live",
+      "updated": "HQ",
       "priority": "high"
     }
   ],
   "openIssueLinks": [
     {
-      "number": 13,
-      "title": "[Exec] KeyBank build to $700 floor",
-      "url": "https://github.com/godkinghades123/houseofhades/issues/13"
+      "number": 17,
+      "title": "[Life] Family care load + housing instability \u2014 multi-year context",
+      "url": "https://github.com/godkinghades123/houseofhades/issues/17"
+    },
+    {
+      "number": 15,
+      "title": "[Brand] Execute Instagram migration \u2192 @houseofhadesinc",
+      "url": "https://github.com/godkinghades123/houseofhades/issues/15"
+    },
+    {
+      "number": 12,
+      "title": "[Content] Optional: true Notion GitHub Issues synced DB (separate from Signal Log)",
+      "url": "https://github.com/godkinghades123/houseofhades/issues/12"
+    },
+    {
+      "number": 11,
+      "title": "[Exec] Reconnect GitHub connector with Projects scope",
+      "url": "https://github.com/godkinghades123/houseofhades/issues/11"
+    },
+    {
+      "number": 10,
+      "title": "[Exec] Weekly watchlist net-change refresh (post Aug 3\u20137)",
+      "url": "https://github.com/godkinghades123/houseofhades/issues/10"
+    },
+    {
+      "number": 8,
+      "title": "Stage 1 content cadence \u2014 ship next posts",
+      "url": "https://github.com/godkinghades123/houseofhades/issues/8"
     },
     {
       "number": 5,
@@ -119,16 +171,6 @@
       "number": 3,
       "title": "Hit weekly water profit target toward rent",
       "url": "https://github.com/godkinghades123/houseofhades/issues/3"
-    },
-    {
-      "number": 8,
-      "title": "Stage 1 content cadence — ship next posts",
-      "url": "https://github.com/godkinghades123/houseofhades/issues/8"
-    },
-    {
-      "number": 15,
-      "title": "[Brand] Execute Instagram migration → @houseofhadesinc",
-      "url": "https://github.com/godkinghades123/houseofhades/issues/15"
     }
   ]
 }
